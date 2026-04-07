@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>etisbew ym</title>
+    <meta property="og:site_name" content="etisbew lanosrep aswqxela">
+    <meta property="og:title" content="alexqwsa's <alternative personal website> or OS">
+    <meta property="og:description" content="pretty self explanitory lol">
+    <meta property="og:image" content="stuff/pfp128p.png">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="stuff/styles/main.css">
+    <script src="stuff/scripts/main.js"></script>
+  </head>
+  
+  <body>
+    <div id="top-bar" class="top-bar">
+      <p style="margin-left: 16px;">
+       alexqwsa's low quality os
+      </p>
+      <p id="time" style="margin-right: 16px;">
+       (insert time here)
+      </p>
+    </div>
+    <img src="stuff/conehead-4x.gif" style="width: 100%; height: 100vh; background-size: cover;">
+    <div id="window welcomescreen" class="window" style="background-color: rgba(0, 0, 0, 0.678); color: white; font-family: Arial, sans-serif; border: 2mm ridge; border-radius: 3px; width: 600px; height: 400px; padding: 16px; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);">
+    <img src="stuff/pfp.png" style="width: 64px; height: 64px; object-fit: cover; border-radius: 3px;">
+    <h1 style="margin: 4px;">welcome to my random OS (or website)</h1>
+    <p id="welcome_screen_paragraph random_text">hello world!</p>
+    <h2 id="introduction">introduction</h2>
+
+    <p>moin, im alex (or alexqwsa if you want to use my alias)</p>
+    <p>im a <s>professional</s> unprofessional developer from niedersachsen, germany</p>
+    
+    <a href="https://catsocial.fyi/@alexqwsa">main social media profile</a>
+    </div>
+    
+
+  </body>
+
+  </html>
+<script>
+  function updateTime() {
+  var timethingadoo = new Date().toLocaleString();
+  var timetext = document.querySelector("#time");
+  timetext.textContent = timethingadoo;
+  }
+
+  setInterval(function() {
+    document.querySelector('#time').innerHTML = new
+  Date().toLocaleString();
+  }, 1000);
+</script>
